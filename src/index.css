@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@import "@fontsource/instrument-sans/400.css";
+@import "@fontsource/instrument-sans/500.css";
+@import "@fontsource/instrument-sans/600.css";
+@import "@fontsource/instrument-sans/700.css";
+
+body {
+  font-family: 'Instrument Sans', sans-serif;
+}
+
+
+@keyframes iconSlide {
+    0%, 25% {
+        transform: translateY(0);
+    }
+
+    35%, 50% {
+        transform: translateY(-100%);
+    }
+
+    60%, 75% {
+        transform: translateY(-200%);
+    }
+
+    85%, 100% {
+        transform: translateY(-300%);
+    }
+}
+
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+
+
+input[type="number"] {
+    -moz-appearance: textfield;
+}
